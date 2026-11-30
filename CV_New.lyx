@@ -1,0 +1,6219 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass moderncv
+\begin_preamble
+\usepackage{standalone}
+\moderncvstyle{classic} % CV theme - options include: 'casual' (default), 'classic', 'oldstyle' and 'banking'
+\moderncvcolor{blue} % CV color - options include: 'blue' (default), 'orange', 'green', 'red', 'purple', 'grey' and 'black'
+
+%\usepackage{lipsum}% Used for inserting dummy 'Lorem ipsum' text into the template
+
+% Reduce document margins
+%\setlength{\hintscolumnwidth}{3cm} % Uncomment to change the width of the dates column
+%\setlength{\makecvtitlenamewidth}{10cm} % For the 'classic' style, uncomment to adjust the width of the space allocated to your name
+
+%\usepackage[utf8]{inputenc}
+
+%\usepackage{booktabs}
+\usepackage{fontawesome}
+\usepackage{marvosym}% For cool symbols.
+%\usepackage{hyperref}
+
+\usepackage{tabularx}
+\usepackage{pifont}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+
+
+%	NAME AND CONTACT INFORMATION SECTION
+%\prefix{Dr.}
+\firstname{Dr.ABHA} % Your first name
+\familyname{GUPTA} % Your last name
+
+% All information in this block is optional, comment out any lines you don't need
+\title{13 March 1991}
+%\address{Aerospace Engineering Department}{Punjab Engineering College (DU), Chandigarh}
+%\address{School of Mechanical Engineering}{VIT Bhopal University, Bhopal}
+
+\mobile{(+91) 7584005484}
+%\fax{(000) 111 1113}
+%\social{github}{stefano-bragaglia}
+\email{abha.gupta91@gmail.com} 
+%\homepage{abhagupta91.github.io}{Website}
+% social link \faGithub, \faSkype, \faLinkedin,\faStackExchange, and \faStackOverflow
+\extrainfo{
+ %   \faGithub\href{https://github.com/abhagupta91}{Github} \quad
+    \faLinkedin\href{https://www.linkedin.com/in/abha-gupta91/}{Linkedin} \quad
+    \faGoogle\href{https://scholar.google.co.in/citations?user=1UmVJD0AAAAJ}{Google Scholar}
+}
+
+%\social[linkedin][www.linkedin.com]{name}
+% The first argument is %the url for the clickable link, the second argument is the url displayed in the %template - this allows special characters to be displayed such as the tilde in this %example
+
+\photo[70pt][0.3pt]{Abha} % The first bracket is the picture height, the second is %the thickness of the frame around the picture (0pt for no frame)
+%\quote{Not Attention, Patience is all we need.}
+
+%----------------------------------------------------------------------------------------
+
+\newcommand{\cvdoublecolumn}[2]{%
+  \cvitem[.75em]{}{%
+    \begin{minipage}[t]{\listdoubleitemcolumnwidth}#1\end{minipage}%
+    \hfill%
+    \begin{minipage}[t]{\listdoubleitemcolumnwidth}#2\end{minipage}%
+    }%
+}
+
+%\usepackage{multibbl}
+%\newcommand{\Colorhref}[3][orange]{\href{#2}{\small\color{#1}#3}}
+
+
+% \newcommand{\cvreference}[7]{%
+%     \textbf{#1}\newline% Name
+%     \ifthenelse{\equal{#2}{}}{}{\addresssymbol~#2\newline}%
+%     \ifthenelse{\equal{#3}{}}{}{#3\newline}%
+%     \ifthenelse{\equal{#4}{}}{}{#4\newline}%
+%     \ifthenelse{\equal{#5}{}}{}{#5\newline}%
+%     \ifthenelse{\equal{#6}{}}{}{\emailsymbol~\texttt{#6}\newline}%
+%     \ifthenelse{\equal{#7}{}}{}{\phonesymbol~#7}}
+\end_preamble
+\options sans, defaultbib
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding iso8859-15
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 11
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered true
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder true
+\pdf_colorlinks true
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize a4
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 0
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\multibib subsection
+\use_bibtopic true
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 1.5cm
+\topmargin 2.5cm
+\rightmargin 1.5cm
+\bottommargin 2.5cm
+\secnumdepth 2
+\tocdepth 2
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+makecvtitle
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Research Interests
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Aerospace Structures
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Isogeometric Analysis (IGA) & Finite Element Analysis (FEA)
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Linear and Nonlinear Analysis of Composite Structures
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \hspace*{}
+\length 1cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+ding{51}
+\end_layout
+
+\end_inset
+
+ 
+\series bold
+Static analysis
+\series default
+ – Bending,
+ Buckling
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \hspace*{}
+\length 1cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+ding{51}
+\end_layout
+
+\end_inset
+
+ 
+\series bold
+Dynamics analysis
+\series default
+ – Free Vibration,
+ Transient
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \hspace*{}
+\length 1cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+ding{51}
+\end_layout
+
+\end_inset
+
+ 
+\series bold
+Analysis under hygrothermal environment
+\end_layout
+
+\begin_layout Section
+Summary
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ 5 Years of post Ph.D.
+ Teaching and Research Experience
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ 7 months of Post Doctoral Research Experience
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Author of 11+ publications in peer- reviewed reputed International Journals and 11 National/International Conferences
+\end_layout
+
+\begin_layout Section
+Education
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+July,
+ 2013 – 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+
+\backslash
+
+\end_layout
+
+\end_inset
+
+24,
+ May,
+ 2019
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Ph.D.
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status open
+
+\begin_layout Plain Layout
+Aerospace Engineering (Structures)
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status open
+
+\begin_layout Plain Layout
+Defense:
+ 9,
+ March,
+ 2020
+\end_layout
+
+\end_inset
+
+Department of Aerospace Engineering 
+\begin_inset Newline newline
+\end_inset
+
+ Indian Institute of Technology Kharagpur,
+ Kharagpur,
+ West Bengal - 721302,
+ India
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+CGPA :
+\end_layout
+
+\end_inset
+
+8.00/10
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+July,
+ 2008 – 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+
+\backslash
+
+\end_layout
+
+\end_inset
+
+July,
+ 2013
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Dual Degree (B.Tech & M.Tech)
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+Aerospace & Avionics
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+Amity Institute of Space Science and Technology 
+\begin_inset Newline newline
+\end_inset
+
+ Amity University,
+ Noida,
+ Sector-125,
+ Noida,
+ UP - 201303,
+ India
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+CGPA :
+\end_layout
+
+\end_inset
+
+9.20/10
+\end_layout
+
+\begin_layout Section
+Skills
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Programming
+\end_layout
+
+\end_inset
+
+MATLAB (Proficient),
+ Mathematica (Basic)
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Scripting
+\end_layout
+
+\end_inset
+
+Latex
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Tools
+\end_layout
+
+\end_inset
+
+LyX,
+ Inkscape,
+ MS office
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Package
+\end_layout
+
+\end_inset
+
+ANSYS,
+ SolidWorks
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Auxiliary Courses
+\end_layout
+
+\end_inset
+
+Behavioural Science Skills,
+ English and Communication skill,
+ German language
+\end_layout
+
+\begin_layout Section
+Professional Experience
+\end_layout
+
+\begin_layout Subsection
+Gandiva Solutions Private Limited
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Jan,
+ 2025 – Present
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status open
+
+\begin_layout Plain Layout
+Director
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status open
+
+\begin_layout Plain Layout
+Gandiva Solutions Private Limited
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ The company aims to specialize in the design,
+ fabrication,
+ and testing of lightweight composite materials and structures tailored for the defense sectors.
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ By integrating advanced technologies and rigorous quality standards,
+ it delivers innovative solutions for aviation and defense applications,
+ ensuring reliability,
+ performance,
+ and support for national security initiatives.
+\end_layout
+
+\begin_layout Subsection
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Subsection
+Family Sabbatical
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+7,
+ Aug,
+ 2024 – 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+
+\backslash
+
+\end_layout
+
+\end_inset
+
+Present
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status open
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status open
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status open
+
+\begin_layout Plain Layout
+Jalbalpur
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status open
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Family Sabbatical,
+ Mar.
+ 2021 – Present
+\end_layout
+
+\end_inset
+
+VIT Bhopal University
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+17,
+ Aug,
+ 2023 – 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+
+\backslash
+
+\end_layout
+
+\end_inset
+
+06,
+ Aug,
+ 2024
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status open
+
+\begin_layout Plain Layout
+Assistant Professor
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status open
+
+\begin_layout Plain Layout
+School of Mechanical Engineering (Aerospace)
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status open
+
+\begin_layout Plain Layout
+VIT Bhopal University
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status open
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Majorly focusing on teaching and research
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Successfully floated new course Vibration and Aeroelasticity.
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Punjab Engineering College,
+ Chandigarh
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+24,
+ Feb,
+ 2021 – 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+
+\backslash
+
+\end_layout
+
+\end_inset
+
+16,
+ Aug,
+ 2023
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Assistant Professor
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+Aerospace Engineering Department
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+Punjab Engineering College
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Successfully floated and completed new course Computational Methods for Structural Analysis for the undergraduate students.
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Designed and Drafted the M.Tech curriculum for the Aerospace Engineering Department,
+ Punjab Engineering College (DU) Chandigarh.
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Set up a Composite Structure Laboratory in the Aerospace Engineering Department,
+ Punjab Engineering College (DU) Chandigarh (Under Process).
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Professor In-Charge of Structures Laboratory in the Aerospace Engineering Department since year 2021.
+\end_layout
+
+\begin_layout Subsection
+Indian Institute of Technology,
+ Delhi
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+10,
+ Aug,
+ 2020 – 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+
+\backslash
+
+\end_layout
+
+\end_inset
+
+22,
+ Feb,
+ 2021
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Post-Doctoral Research Fellow
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+Department of Applied Mechanics
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+Indian Institute of Technology,
+ Delhi
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Worked on Isogeometric computational approach
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset space \hspace*{}
+\length 1cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+ding{51}
+\end_layout
+
+\end_inset
+
+ To obtain nonlinearly elastic constitutive relations of special Cosserat rods.
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset space \hspace*{}
+\length 1cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+ding{51}
+\end_layout
+
+\end_inset
+
+ To model the effects of surface elasticity and residual surface stresses in nanorods and nanotubes
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Advisor :
+\end_layout
+
+\end_inset
+
+
+\series bold
+Dr.
+ Ajeet Kumar
+\series default
+ (
+\shape italic
+\color orange
+
+\begin_inset CommandInset href
+LatexCommand href
+name "Website"
+target "https://web.iitd.ac.in/\\%5C\\%C2\\%5C\\%A0ajeetk"
+literal "false"
+
+\end_inset
+
+
+\shape default
+\color inherit
+)
+\end_layout
+
+\begin_layout Subsection
+Punjab Engineering College
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+6,
+ Aug,
+ 2019 – 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+
+\backslash
+
+\end_layout
+
+\end_inset
+
+5,
+ Aug,
+ 2020
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Assistant Professor
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+Aerospace Engineering Department
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+Punjab Engineering College
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Proactively explored and implemented innovative teaching techniques to keep students engaged and motivated
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Subsection
+Indian Institute of Technology Kharagpur
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+July,2014 – 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+
+\backslash
+
+\end_layout
+
+\end_inset
+
+Dec,2018
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Teaching Assistant
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+Department of Aerospace Engineering
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+Indian Institute of Technology Kharagpur
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Assisted teaching for various graduate level courses:
+ Finite Element Methods,
+ Mechanics,
+ Engineering Drawing and Computer Graphics,
+ Aircrafts Structure Laboratory,Aircraft Design and Optimization 
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Instructor :
+\end_layout
+
+\end_inset
+
+
+\series bold
+Prof.
+ B.
+ N.
+ Singh and Dr.
+ Anup Ghosh
+\series default
+ (
+\shape italic
+\color orange
+
+\begin_inset CommandInset href
+LatexCommand href
+name "Website"
+target "http://www.iitkgp.ac.in/department/AE"
+literal "false"
+
+\end_inset
+
+
+\shape default
+\color inherit
+) 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Administrative Responsibilities
+\end_layout
+
+\begin_layout Subsection
+VIT Bhopal University
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ NSS Programm Officer,
+ 5th Dec 2023 - 06,
+ Aug,
+ 2024
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ 
+\series bold
+Aerospace Newsletter -
+\series default
+ Faculty Coordinator,
+ 8th Dec 2023 - 06,
+ Aug,
+ 2024
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ IEI Aerospace Chapter - Faculty Coordinator,
+ 18th Oct 2023 - 06,
+ Aug,
+ 2024
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+
+\series bold
+ Faculty Coordinator
+\series default
+ for 
+\begin_inset Quotes eld
+\end_inset
+
+Hospitality & Guest Care
+\begin_inset Quotes erd
+\end_inset
+
+ of 
+\begin_inset Quotes eld
+\end_inset
+
+AdVITya 2024
+\begin_inset Quotes erd
+\end_inset
+
+ (annual fest) of VIT Bhopal University.
+ From 22nd Feb to 24th Feb 2024
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Organised a “Blood Donation Camp” and “Seven-day special camp” as an NSS Programme Officer,
+ on December 14,
+ 2023,
+ and 8th Feb 2024 to 14th Feb 2024 (Kachnariya Village) respectively.
+\end_layout
+
+\begin_layout Subsection
+Punjab Engineering College,
+ Chandigarh
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ 
+\series bold
+Coordinator of Industry Academia Expert Lecture Week
+\series default
+,
+ 20-24 March 2023 to facilitate students to cope with industry expectations and a better understanding of the latest trends in the industry.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ 
+\series bold
+PEC Representative
+\series default
+ of 
+\series bold
+Airbus panel discussion
+\series default
+ on the topic “Future of Aviation” on 24th August 2022 at PEC Chandigarh
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Cordinated
+\series bold
+ Kanpur 1
+\series default
+ Handing ceremony,
+ 11th Nov 2022,
+ 
+\series bold
+in presence of Honourable Chief Guest Air Marshal Radhakrishnan Radhish (AVSM & VM),
+ 
+\series default
+Air Vice Marshal G K Mohan AOC,
+ Advance Headquarter WAC and Honourable Director Dr.
+ Baldev Setia,
+ Punjab Engineering College and other Dignitaries.
+ Organised by Indian Air Force and PEC Chandigarh.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ 
+\series bold
+Coordinator,
+ Editor and Organising committee member
+\series default
+ of 
+\series bold
+
+\begin_inset Quotes eld
+\end_inset
+
+35th National Convention of Aerospace Engineers and National Conference
+\series default
+
+\begin_inset Quotes erd
+\end_inset
+
+ on the theme Smart materials and their Applications in Aerospace Structure,
+ to be organised during 25-26 November,
+ 2022.
+ Organised in association with The Institution of Engineers (India) Chandigarh Center and Aeronautical Society of India (AeSI).
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Coordinated One Day Seminar & Annual Meet on 
+\series bold
+Aeronautical Materials & Systems for Defence Applications
+\series default
+ by ARP (AR&DB) Kanpur & PEC Chandigarh held on 30th March 2022
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Coordinated
+\series bold
+ Kalpana Chawla Memorial Day
+\series default
+ on 22 March 2022
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Also coordinated many departmental events,
+ both technical as well as motivational
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Appointed as 
+\series bold
+Committee member
+\series default
+ of the 
+\series bold
+Centenary Celebration
+\series default
+ of the PEC Chandigarh
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ 
+\series bold
+Faculty Advisor
+\series default
+ of CanSat 2022:
+ Tethered Payload Mission,
+ organized by the American Astronautical Society (AAS).
+ (Date:
+ 25th April 2022 and 23rd June 2022) 
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \hspace*{}
+\length 1cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+ding{51}
+\end_layout
+
+\end_inset
+
+ Team InSpace from Punjab Engineering College secured the 11th rank worldwide in the remote demonstration round and an overall rank of 23 amongst the top universities around the world.
+ More than 200 teams from different countries around the world had participated in the same
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Supervised 
+\series bold
+Educational Tour
+\series default
+ of 1 week for 2nd year students to Airbus,
+ Helicopter Division HAL and NAL of Semester 19201
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Coordinator of 
+\series bold
+Industry Academia Expert Lecture Week
+\series default
+,
+ August 2019
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Coordinator of 
+\series bold
+Weekly Seminar
+\series default
+ of Semester 19202 conducted by the aerospace department of PEC.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Prepared Self-Assessment Report (SAR) for Aerospace Engineering Department and assisted in managing and documenting the work related to NBA for the year 2122.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Organized a webinar on 
+\series bold
+Composite Materials and Manufacturing process
+\series default
+ in July 20
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \hspace*{}
+\length 1cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+ding{51}
+\end_layout
+
+\end_inset
+
+ Lecture was delivered by Dr.
+ Ramesh Kumar M,
+ Chief Scientist,
+ Head Quality Assurance and Deputy Head,
+ Advanced Composites Division,
+ CSIR National Aerospace Laboratories (NAL)
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Actively and effectively done counselling of several students and imparted values and motivation for their goals in life
+\end_layout
+
+\begin_layout Section
+Research Experience
+\end_layout
+
+\begin_layout Subsection
+Indian Institute of Technology Kharagpur
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+July,2013 – 24,
+ May,2019
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status open
+
+\begin_layout Plain Layout
+PhD Thesis
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+Nonlinear Static and Dynamic Isogeometric Analysis of Laminated and Sandwich Composite Plates under Hygrothermal Environment Using Nonpolynomial Shear Deformation Theory
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Proposed an effective NURBS-based isogeometric model for structural analysis of multi-layered composite plates using inverse hyperbolic shear deformation theory (IHSDT)
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Incorporated Green-Lagrange nonlinearity in the proposed model
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Investigated the computational efficacy of the present isogeometric finite element approach which ascertains the supremacy over traditional FEM in terms of total solution time vs.
+ total number of elements.
+ This feature has a prominent application in the structural industry where computational efficiency and cost are great concern
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Validation and investigation of NURBS-based linear and nonlinear static and dynamic analysis of composite plate using present IGA-IHSDT under hygrothermal environment 
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Supervisor :
+\end_layout
+
+\end_inset
+
+
+\series bold
+Dr.
+ Anup Ghosh
+\series default
+,
+ 
+\shape italic
+Associate Professor (
+\color orange
+
+\begin_inset CommandInset href
+LatexCommand href
+name "Website"
+target "http://www.iitkgp.ac.in/department/AE/faculty/ae-anup"
+literal "false"
+
+\end_inset
+
+
+\color inherit
+)
+\end_layout
+
+\begin_layout Subsection
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Subsection
+Indian Institute of Technology,
+ Delhi
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+10,
+ Aug,
+ 2020 – 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+
+\backslash
+
+\end_layout
+
+\end_inset
+
+22,
+ Feb,
+ 2021
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Post-Doctoral Research Fellow
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+Department of Applied Mechanics
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+Indian Institute of Technology,
+ Delhi
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Worked on Isogeometric computational approach
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset space \hspace*{}
+\length 1cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+ding{51}
+\end_layout
+
+\end_inset
+
+ To obtain nonlinearly elastic constitutive relations of special Cosserat rods.
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset space \hspace*{}
+\length 1cm
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+ding{51}
+\end_layout
+
+\end_inset
+
+ To model the effects of surface elasticity and residual surface stresses in nanorods and nanotubes
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Advisor :
+\end_layout
+
+\end_inset
+
+
+\series bold
+Dr.
+ Ajeet Kumar
+\series default
+ (
+\shape italic
+\color orange
+
+\begin_inset CommandInset href
+LatexCommand href
+name "Website"
+target "https://web.iitd.ac.in/\\%5C\\%C2\\%5C\\%A0ajeetk"
+literal "false"
+
+\end_inset
+
+
+\shape default
+\color inherit
+)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Publications
+\end_layout
+
+\begin_layout Subsection
+Journal Articles
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+2023
+\end_layout
+
+\end_inset
+
+ Surendra Verma,
+ Abha Gupta,
+ Rabindra Prasad,
+ & Donatus Oguamanama(2024).
+ NURBS-based isogeometric formulation for linear and nonlinear buckling analysis of laminated composite plates using constrained and unconstrained TSDTs.
+ Aerospace Science and Technology,
+ 109561.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+2023
+\end_layout
+
+\end_inset
+
+ Surendra Verma,
+ Abha Gupta,
+ B R Thakur,
+ Donatus Oguamanama & B N Singh.
+ Verma (2024).
+ A unified buckling formulation for linear and nonlinear analysis of laminated plates using penalty based C0 FEM-HSDT model.
+ International Journal of Non-Linear Mechanics,
+ 159,
+ 104619.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+%
+\backslash
+cvitem{2023} Rabindra Prasad,
+ Harikishor Kumar,
+ Parshant Kumar & Abha Gupta (2023).
+ Nugget zone characterization of friction stir welded hypereutectic Al-Si alloy.
+ Engineering Research Express,
+ 5(1),
+ p.015032.
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+%
+\backslash
+cvitem{2022}{Muskan Laul,
+ Aditya Singh Barget,
+ Tsering Chosphel,
+ Abha Gupta (2022).
+ Application of UAV in pest detection using IoT.
+ Specialusis Ugdymas Multidisciplinary.
+ Issue No 1,
+ Vol 43,
+ Page 1-11.
+ }
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+2023
+\end_layout
+
+\end_inset
+
+Sharma,
+ N.,
+ Singh,
+ J.,
+ & Gupta,
+ A.
+ (2023,
+ November).
+ Medium altitude aerial vehicle winglet modeling and analysis.
+ In AIP Conference Proceedings (Vol.
+ 2821,
+ No.
+ 1).
+ AIP Publishing.
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset bibtex
+LatexCommand bibtex
+btprint "btPrintAll"
+bibfiles "../../MTJ/CV/journal"
+options "../../MTJ/CV/plainyrrev"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Book Chapters
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+2021
+\end_layout
+
+\end_inset
+
+Amish Jindal,
+ Manini Mittal,
+ Gandharv Jaggi,
+ Shiv Mehta & Abha Gupta(2022).
+ "Development of a flight simulator for low-end computers." In Aerospace and Associated Technology:
+ Proceedings of the Joint Conference of ICTACEM 2021,
+ APCATS 2021,
+ AJSAE 2021 and AeSI 20,
+ p.
+ 222.
+ Taylor & Francis Group (CRC Press),
+ 2022.
+
+\shape italic
+\color orange
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "10.1201/9781003324539-40"
+target "https://doi.org/10.1201/9781003324539-40"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+2017
+\end_layout
+
+\end_inset
+
+Abha Gupta & Anup Ghosh.
+ "Transient analysis of anti-symmetric cross-ply and angle-ply laminated composite plates using nurbs-based isogeometric analysis." In 58th AIAA/ASCE/AHS/ASC Structures,
+ Structural Dynamics,
+ and Materials Conference,
+ p.
+ 1980.
+ AIAA Scitech Forum,
+ 2017.
+ 
+\shape italic
+\color orange
+
+\begin_inset CommandInset href
+LatexCommand href
+name "10.2514/6.2017-1980"
+target "https://doi.org/10.2514/6.2017-1980"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+In Conference Proceedings
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+2022
+\end_layout
+
+\end_inset
+
+Abha Gupta,
+ Rabindra Prasad,
+ Surendra Verma.
+ Static and dynamic analysis using NURBS-based isogeometric approach of composite plates under hygrothermal environment.
+ In 
+\series bold
+35th National convention of Aerospace Engineers and National Seminar
+\series default
+ on "Smart Materials and their Applications in Aerospace Structures",
+ November 25-26,
+ 2022,
+ The Institution of Engineers (India) Chandigarh Center.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+2022
+\end_layout
+
+\end_inset
+
+Rabindra Prasad,
+ Abha Gupta & Surendra Verma.
+ Nugget Zone Characterization of Friction Stir Welded A7075/ZrB2 In Situ Composites.
+ In 
+\series bold
+35th National convention of Aerospace Engineers and National Seminar 
+\series default
+on "Smart Materials and their Applications in Aerospace Structures",
+ November 25-26,
+ 2022,
+ The Institution of Engineers (India) Chandigarh Center.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+2022
+\end_layout
+
+\end_inset
+
+Nandni Sharma,
+ Jagnoor Singh & Abha Gupta.
+ Medium altitude aerial vehicle winglet modeling and analysis.
+ In 
+\series bold
+International Conference on Contemporary Innovations in Mechanical Engineering (CIME 2022)
+\series default
+,
+ 22nd 23rd April 2022,
+ Rajeev Gandhi Memorial College of Engineering and Technology.
+ (Paper ID:
+ 266)
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+2021
+\end_layout
+
+\end_inset
+
+Amish Jindal,
+ Manini Mittal & Abha Gupta.
+ Cloud Based Path Planning System for Multirotor Drones.
+ In 
+\series bold
+AIAA Region VII Student Conference
+\series default
+,
+ 29 – 30 November 2021.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+2021
+\end_layout
+
+\end_inset
+
+Nandni Sharma,
+ Gaurav Chhabra & Abha Gupta.
+ Modelling and analysis of winglet morphing for aerial vehicles.
+ In 
+\series bold
+8th International Conference on Theoretical,
+ Applied,
+ Computational and Experimental Mechanics (ICTACEM)
+\series default
+,
+ 21-22 December 2021,
+ Indian Institute of Technology,
+ Kharagpur.
+ 
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+2021
+\end_layout
+
+\end_inset
+
+Harnam Singh,
+ Chahel Balasubramaniyan & Abha Gupta.
+ Dynamic analysis of folded laminated composite plates.
+ In 
+\series bold
+AIAA Region VII Student Conference
+\series default
+,
+ 29 – 30 November 2021.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+2021
+\end_layout
+
+\end_inset
+
+Amish Jindal,
+ Manini Mittal,
+ Gandharv Jaggi,
+ Abha Gupta and Shiv Mehta.
+ Development of an open source flight simulator.
+ In 
+\series bold
+8th International Conference on Theoretical,
+ Applied,
+ Computational and Experimental Mechanics (ICTACEM)
+\series default
+,
+ 21-22 December 2021,
+ Indian Institute of Technology,
+ Kharagpur.
+ 
+\series bold
+Recipient of the Best Paper in Flight Mechanics.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+2021
+\end_layout
+
+\end_inset
+
+Nandni Sharma,
+ Gaurav Chhabra & Abha Gupta.
+ Design and Analysis Of Span-Wise Morphing Winglet.
+ In 
+\series bold
+International ICONTECH SYMPOSIUM-4 on Innovative Surveys in Positive Sciences
+\series default
+,
+ 18th-19th July 2021,
+ Adana Turkey.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+2017
+\end_layout
+
+\end_inset
+
+Abha Gupta & Anup Ghosh.
+ Static and transient analysis of sandwich composite plates using isogeometric analysis.
+ In 
+\series bold
+International Conference on Composite Materials and Structures
+\series default
+,
+ ICCMS,
+ 27th - 29th December 2017,
+ IIT Hyderabad,
+ India.
+ (Paper ID - 454)
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+2017
+\end_layout
+
+\end_inset
+
+Abha Gupta & Anup Ghosh.
+ Transient Analysis of Anti-Symmetric Cross-Ply and Angle-Ply Laminated Composite Plates Using Nurbs-Based Isogeometric Analysis.
+ In 
+\series bold
+58th AIAA/ASCE/AHS/ASC Structures,
+ Structural Dynamics,
+ and Materials Conference
+\series default
+ (p.
+ 1980),
+ 09th -13th January 2017,
+ Grapevine,
+ Texas,
+ U.S.A.
+ 
+\series bold
+Recipient of the Best Presentation by session chair
+\series default
+,
+ William A.
+ Welsh.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+2016
+\end_layout
+
+\end_inset
+
+Abha Gupta & Anup Ghosh.
+ Bending Analysis of Laminated and Sandwich Composite Reissner-mindlin Plates Using Nurbs-based Isogeometric Approach.
+ In 11th International Symposium on Plasticity and Impact Mechanics,
+ IMPLAST,
+ 12th -14th December 2016,
+ IIT Delhi,
+ India.
+ (IMP-261)
+\end_layout
+
+\begin_layout Section
+Projects Proposed
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+
+Submitted a project proposal to SERB-SURE on title “Design and Development of Novel Aluminum Foam Sandwich Composites Exploiting Friction Stir Welding Technique to Provide Superior Structural Integrity and Protection Against Ballistic Impact” Application number:
+ SUR/2023/004655,
+ in collaboration with IIITDM Jabalpur,
+ 
+\shape italic
+Proposed Budget:
+ 25,75,764/- (INR),
+
+\shape default
+ as a Co-PI 
+\series bold
+
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Item
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+
+ Project Approved on title “Exofoliation of Friction Stir Welding to fabricate Sandwich Composite for Superior Structural Integrity and Protection against Ballistic Impact” Proposed Budget:
+ 41,00,000/- (INR),
+ as a 
+\series bold
+Co-PI.
+
+\series default
+ Agency:
+ DRDO,
+ Dare to Dream 4.0 
+\end_layout
+
+\end_inset
+
+
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Item
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+
+Submitted a project proposal to MPCST research Grant on “Integrating Sub-D Modelling and Isogeometric Analysis for Enhanced Design and 3D Printing of Negative Poisson’s Ratio Lattice Structures”,
+ in collaboration with VIT Bhopal University
+\series bold
+.
+ 
+\series default
+Proposed Budget:
+ 9,90,000/- INR,
+ as a PI
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+
+Submitted a project proposal to the Ministry of Earth Sciences (MOEs) entitled as “Improving Infrastructure Resilience in the Himalayan Region through Predictive Models for Sustainable Development Against Freeze-Thaw Weathering Challenges” (File Number:
+ GS/091/15-10-2023);
+ in collaboration with IIT Patna.
+ Proposed Budget:
+ 1,55,92,777/- INR,
+ as a Co-PI 
+\begin_inset Note Note
+status open
+
+\begin_layout Item
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+
+
+\begin_inset Quotes eld
+\end_inset
+
+Development of a navigation system to aid in brain tumour surgery incorporating advanced radiology sequences
+\begin_inset Quotes erd
+\end_inset
+
+ in collaboration with PGIMER Chandigarh,
+ IIT Mandi and PEC Chandigarh.
+ Funding Agency:
+ Department of Biotechnology (Ministry of Science and Technology,
+ GOI),
+ 
+\shape italic
+Proposed Budget:
+ 80,00,000/- (INR)
+\shape default
+,
+ Status:
+ Submitted.
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Patents
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Filled
+\end_layout
+
+\end_inset
+
+
+\series bold
+A holder for stirrer
+\series default
+.
+ Application No.
+ 202211036036.
+ Filled on 23rd June 2022.
+ Patent filed for Intellectual Property India.
+ 
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Item
+Patent applied by Amity University.
+ Inventor:
+ Rabindra Prasad;
+ Co-Inventors:
+ Harikishor Kumar,
+ Parshant Kumar,
+ Abha Gupta,
+ and Surendra Verma.
+ 
+\end_layout
+
+\end_inset
+
+
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+To be filled
+\end_layout
+
+\end_inset
+
+
+\series bold
+Fabrication of Low-Cost Localized Metallic Foam via Friction Stir Processing
+\end_layout
+
+\begin_layout Item
+Inventor:
+ Rabindra Prasad;
+ Co-Inventors:
+ Dr.
+ Harikishor Kumar,
+ Dr.
+ Parshant Kumar,
+ Dr.
+ Abha Gupta,
+ Dr.
+ Manvandra Kumar Singh,
+ Nitesh Kumar Sinha,
+ Dr.
+ Surendra Verma,
+ Ashish Singh Pareta
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Industrial Consultancy
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+
+
+\series bold
+Spacejam UAV Chandigarh
+\series default
+,
+ Structural Design and Analysis of Loitering Munition UAV.
+ PI:
+ Dr.
+ Abha Gupta;
+ Co-PI:
+ Dr.
+ T.
+ K.
+ Jindal.
+ Job No- PEC/AED/Cons/22-23/1140 (completed)
+\end_layout
+
+\begin_layout Section
+Teaching Experience
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Section
+Student Guidance
+\end_layout
+
+\begin_layout Subsection
+B.Tech Level at PEC Chandigarh
+\end_layout
+
+\begin_layout Plain Layout
+\align left
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+resizebox{1.0
+\backslash
+textwidth}{!}{
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="5">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="5text%">
+<column alignment="center" valignment="top" width="25text%">
+<column alignment="center" valignment="top" width="9text%">
+<column alignment="center" valignment="top" width="10text%">
+<column alignment="center" valignment="top" width="49text%">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+S No.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Project
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+No.
+ of Students
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Semester
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Topics
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Major Project 2
+\end_layout
+
+\begin_layout Plain Layout
+(AEN 451)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+11 +
+\end_layout
+
+\begin_layout Plain Layout
+8 +
+\end_layout
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2022-2 + 2021-2 +
+\end_layout
+
+\begin_layout Plain Layout
+1920-2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset space \hspace{}
+\length 0.5cm
+\end_inset
+
+ Designing,
+ manufacturing and structural testing of carbon fiber propeller;
+ Design and analysis of various morphing winglet configurations;
+ and Development of an open source flight simulator;
+ and other projects
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Major Project 1
+\end_layout
+
+\begin_layout Plain Layout
+(AEN 441)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+7 + 2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2122-1 +
+\end_layout
+
+\begin_layout Plain Layout
+1920-1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset space \hspace{}
+\length 0.5cm
+\end_inset
+
+ Fabrication and study of the mechanical behavior;
+ Static and dynamic analysis;
+ – of functionally graded plate under hygrothermal environment;
+ and other projects
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Minor Project
+\end_layout
+
+\begin_layout Plain Layout
+(AEN 321)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2122-1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset space \hspace{}
+\length 0.5cm
+\end_inset
+
+ Dynamic analysis of folded laminated composite plates;
+ and other projects
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Facilitator to Summer Interns of Amity University Noida (Aerospace Engineering)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2 Months in 2021-2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset space \hspace{}
+\length 0.08cm
+\end_inset
+
+Finite Element Bending Analysis of Beams using MATLAB
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Undergraduate Courses,
+ Taught at VIT Bhoplal University
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Plain Layout
+\align left
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+resizebox{1.0
+\backslash
+textwidth}{!}{
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Tabular
+<lyxtabular version="3" rows="3" columns="6">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="5text%">
+<column alignment="center" valignment="top" width="35text%">
+<column alignment="center" valignment="top" width="15text%">
+<column alignment="center" valignment="top" width="15text%">
+<column alignment="center" valignment="top" width="10text%">
+<column alignment="center" valignment="top" width="10text%">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+S.
+ No.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Course Title & Code
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Odd Semester
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Even Semester
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+No.of Times
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Developed by me
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Composite Materials and Mechanics (ASE3009)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+-
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+-
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+No
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Engineering Design and Modelling (ME2014))
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+-
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+-
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+No
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ ASE3009 - Composite Materials and Mechanics
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ ASE2010 - Guidance Navigation and Control
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ ME2014 - Engineering Design and Modelling
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Vibration and Aeroelasticity (
+\series bold
+Developed by me
+\series default
+)
+\end_layout
+
+\begin_layout Subsection
+Graduate Courses,
+ Taught at Punjab Engineering College (PEC) Chandigarh
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Plain Layout
+\align left
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+resizebox{1.0
+\backslash
+textwidth}{!}{
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Tabular
+<lyxtabular version="3" rows="3" columns="6">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="5text%">
+<column alignment="center" valignment="top" width="35text%">
+<column alignment="center" valignment="top" width="15text%">
+<column alignment="center" valignment="top" width="15text%">
+<column alignment="center" valignment="top" width="10text%">
+<column alignment="center" valignment="top" width="10text%">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+S.
+ No.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Course Title & Code
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Odd Semester
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Even Semester
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+No.of Times
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Developed by me
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Computational Methods for Structural Analysis
+\end_layout
+
+\begin_layout Plain Layout
+(AER 1102)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+22231
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+-
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Yes
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Composite Materials and Structures
+\end_layout
+
+\begin_layout Plain Layout
+(AER1103)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+-
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+22232
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Yes
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ AER1102 - Computational Methods for Structural Analysis (
+\series bold
+Developed by me
+\series default
+)
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ AER1103 - Composite Materials and Structures (
+\series bold
+Developed by me
+\series default
+)
+\end_layout
+
+\begin_layout Subsection
+Undergraduate Courses,
+ Taught at Punjab Engineering College (PEC) Chandigarh
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Plain Layout
+\align left
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+resizebox{1.0
+\backslash
+textwidth}{!}{
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Tabular
+<lyxtabular version="3" rows="8" columns="6">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="5text%">
+<column alignment="center" valignment="top" width="35text%">
+<column alignment="center" valignment="top" width="15text%">
+<column alignment="center" valignment="top" width="15text%">
+<column alignment="center" valignment="top" width="10text%">
+<column alignment="center" valignment="top" width="10text%">
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+S.
+ No.
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Course Title & Code
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Odd Semester
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Even Semester
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+No.of Times
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Developed by me
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Composite Material
+\end_layout
+
+\begin_layout Plain Layout
+(AE 2012)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+22231
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+-
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Composite Material
+\end_layout
+
+\begin_layout Plain Layout
+(AEN 415)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+22231
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+19202,
+ 20212,
+\end_layout
+
+\begin_layout Plain Layout
+21222
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Yes
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Dynamics of Aerospace Structures
+\end_layout
+
+\begin_layout Plain Layout
+(AEN 424)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+-
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+19202,
+ 20212,
+\end_layout
+
+\begin_layout Plain Layout
+21222
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Yes
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Aircraft Structural Analaysis and Design
+\end_layout
+
+\begin_layout Plain Layout
+(AEN 208)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+-
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+19202,
+ 20212,
+\end_layout
+
+\begin_layout Plain Layout
+21222
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Yes
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Vibration and Aeroelasticity
+\end_layout
+
+\begin_layout Plain Layout
+(AEN 301)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+19201,
+ 21221,
+\end_layout
+
+\begin_layout Plain Layout
+22231
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+-
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Yes
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Aerospace Structures
+\end_layout
+
+\begin_layout Plain Layout
+(AEN1403)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+19201,
+ 21221
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+-
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Yes
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+7
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Solid Mechanics
+\end_layout
+
+\begin_layout Plain Layout
+(AEN 1303)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+19201,
+ 21221,
+\end_layout
+
+\begin_layout Plain Layout
+22231
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+-
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Yes
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ AEN2012 - Composite Material 
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ AEN415 - Composite Material (
+\series bold
+Developed by me
+\series default
+)
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ AEN424 - Dynamics of Aerospace Structures (
+\series bold
+Developed by me
+\series default
+)
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ AEN208 - Aircraft Structural Analysis and Design (
+\series bold
+Developed by me
+\series default
+)
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ AEN301 - Vibration and Aeroelasticity (
+\series bold
+Developed by me
+\series default
+)
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ AEN1403 - Aerospace Structures (
+\series bold
+Developed by me
+\series default
+)
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ AEN1303 - Solid Mechanics (
+\series bold
+Developed by me
+\series default
+)
+\end_layout
+
+\begin_layout Section
+Short Term Courses/ Webinar Attended/ Delivered
+\end_layout
+
+\begin_layout Subsection
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Subsection
+Attended one-day national seminar on
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Dec,
+ 2021
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Additive Manufacturing:
+ Trends & opportunities
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ At Department of Mechanical Engineering PEC Chandigarh
+\end_layout
+
+\end_inset
+
+Attended a short-term course on
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Nov,
+ 2019
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Isogeometric Analysis:
+ Basic and Advanced Applications
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Lecture was delivered by the pioneer of Isogeometric Analysis,Prof.
+ A.
+ Reali of the University of Pavia,
+ Italy at NIT Warangal
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Learned the nuances of the advanced Isogeometric Analysis approach
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Awarded GRADE A
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Entry
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Dec,
+ 2014
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Multi-Scale Modeling
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Lecture wasdeliveredby Prof.
+ Samit Royof the University of Alabama,Tuscaloosa at IIT Kharagpur
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Learned the implementation of multi-scale modeling and the benefit for the complex problem
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Awarded GRADE A
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Attended a webinar on
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+May,
+ 2020
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Journey into the Real Womankind- A Spiritual Tattva
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Life transforming course from 29th May-3rd June 2020
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Learned the skills of self-empowerment and mind management
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Achieved Honors certificate
+\end_layout
+
+\begin_layout Section
+Awards/Honors/Recognition/Contribution
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Won 
+\series bold
+first prize in the Dare to Dream 4.0 Contest
+\series default
+ (2023-2024),
+ Category:
+ Individual,
+ organised by the 
+\series bold
+DRDO
+\series default
+.
+ Form ID:
+ 5966.
+ Challenge area:
+ Exploring Unthinkable and Unimaginable
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ National Service Scheme (NSS) 
+\series bold
+Programm Officer 
+\series default
+from 5th Dec 2023 - 06,
+ Aug,
+ 2024.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ 
+\series bold
+Organised
+\series default
+ a “Blood Donation Camp” and “Seven-day special camp” as an NSS Programme Officer,
+ on December 14,
+ 2023,
+ and 8th Feb 2024 to 14th Feb 2024 (Kachnariya Village) respectively at VIT Bhopal University.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Award of recognition and commendation as a 
+\series bold
+Co-Convener 
+\series default
+for the
+\series bold
+ 2nd International Conference
+\series default
+ on “ Sustainable Technologies and Advances in Automation,
+ Aerospace and Robotics (STAAAR-2023)” organized by the School of Mechanical Engineering,
+ VIT Bhopal from December 15-16,
+ 2023.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Coordinator of the
+\series bold
+ 35th National Convention of Aerospace Engineers and National Seminar
+\series default
+ on "Smart Materials and their Applications in Aerospace Structures",
+ November 25-26,
+ 2022,
+ The Institution of Engineers (India) Chandigarh Center.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ 
+\series bold
+Awarded as the 'Best Paper in Flight Mechanics' 
+\series default
+in the 8th International Conference on Theoretical,
+ Applied,
+ Computational and Experimental Mechanics (ICTACEM),
+ 21-22 December 2021,
+ organised by Indian Institute of Technology,
+ Kharagpur.
+ 
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ 
+\series bold
+PEC Representative
+\series default
+ of Airbus panel discussion on the topic “Future of Aviation” on 24th August 2022 at PEC Chandigarh.
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ 
+\series bold
+Letter of Appreciation
+\series default
+ for recognizing my hard work and tireless efforts during Feb 2021-Dec 2022 from Head of Aerospace Engineering Department PEC Chandigarh
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Influenced scientific community during paper presentation at 
+\series bold
+AIAA SciTech 2017 held at Texas,
+ USA
+\series default
+ and received appreciation letter from session chair William A.
+ Welsh fromSikorsky Aircraft Corporation (Lockheed Martin)
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ 
+\series bold
+First prize
+\series default
+ in the 
+\series bold
+oral-presentation in Research Scholar's Day-2018
+\series default
+ of the Aerospace Department,
+ Indian Institute of Technology,
+ Kharagpur
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ 
+\series bold
+Bronze Medalist
+\series default
+ in Dual Degree at Amity Institute of Space Science and Technology
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ MHRD fellowship during PhD program
+\end_layout
+
+\begin_layout Item
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Awarded the finalist certificate in the event LIFT OFF organized by IIT Bombay,
+ 2011
+\end_layout
+
+\begin_layout Section
+Other Activities
+\end_layout
+
+\begin_layout Standard
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Entry
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+Jan,
+ 2025 – Present
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status open
+
+\begin_layout Plain Layout
+Director
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+Gandiva Solutions Private Limited
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ The company aims to specialize in the design,
+ fabrication,
+ and testing of lightweight composite materials and structures tailored for the Airforce and Army defense sectors.
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ By integrating advanced technologies and rigorous quality standards,
+ it delivers innovative solutions for aviation and defense applications,
+ ensuring reliability,
+ performance,
+ and support for national security initiatives.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+July,
+ 2018 – present
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Teacher
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+at Susamskar Foundation
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Instil the value education in the young minds (
+\shape italic
+\color orange
+
+\begin_inset CommandInset href
+LatexCommand href
+name "Website"
+target "http://www.susamskar.com"
+literal "false"
+
+\end_inset
+
+
+\shape default
+\color inherit
+)
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status open
+
+\begin_layout Plain Layout
+April,
+ 2021 – July,
+ 2021
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Coordinated
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+a webinar on 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+"
+\end_layout
+
+\end_inset
+
+
+\series bold
+Decoding Depression
+\series default
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+"
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ It was in collaboration with IIM Ranchi
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Lecture delivered by Dr.
+ Ashish Pakhre,
+ MBBS,
+ MD (Psychiatry),
+ 
+\series bold
+AIIMS
+\series default
+,
+ New Delhi
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Oct,
+ 2019
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Volunteered
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+UDGAAR 2019
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Making India Addiction Free,
+ Annual Mega Youth Fest.
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Dec,
+ 2014
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Volunteered
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+International Conference on Theoretical,
+ Applied,
+ Computational and Experimental Mechanics (ICTACEM 2014)
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+Conference at IIT Kharagpur
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Memberships
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+Sept,
+ 2021
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Associate Member and Chartered Engineer
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+The Institution of Engineers (India)
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+Member No.
+ AM1995091
+\end_layout
+
+\begin_layout Entry
+\begin_inset Argument 1
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 2
+status collapsed
+
+\begin_layout Plain Layout
+Member
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 3
+status collapsed
+
+\begin_layout Plain Layout
+The Aeronautical Society of India
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 4
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Argument 5
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+Member No.
+ 21650
+\end_layout
+
+\begin_layout Section
+References
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="3" columns="2">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top">
+<column alignment="right" valignment="top">
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Box Frameless
+position "t"
+hor_pos "l"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "4in"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+
+\series bold
+Dr.
+ Anup Ghosh
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+ 
+\shape italic
+Associate Professor
+\shape default
+
+\begin_inset Newline newline
+\end_inset
+
+ 
+\shape italic
+Department of Aerospace Engineering
+\shape default
+ 
+\begin_inset Newline newline
+\end_inset
+
+ Indian Institute of Technology Kharagpur
+\begin_inset Newline newline
+\end_inset
+
+ Kharagpur,
+ West Bengal - 721302,
+ India
+\begin_inset Newline newline
+\end_inset
+
+ ☎
+\begin_inset space \space{}
+\end_inset
+
++91 3222 283010
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+Letter
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \space{}
+\end_inset
+
+
+\begin_inset CommandInset href
+LatexCommand href
+target "anup@aero.iitkgp.ac.in"
+type "mailto:"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Box Frameless
+position "t"
+hor_pos "l"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "4in"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+
+\series bold
+Dr.
+ K.
+ P.
+ Sinhamahapatra
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+ 
+\shape italic
+Professor
+\shape default
+
+\begin_inset Newline newline
+\end_inset
+
+ 
+\shape italic
+Department of Aerospace Engineering
+\shape default
+ 
+\begin_inset Newline newline
+\end_inset
+
+ Indian Institute of Technology Kharagpur
+\begin_inset Newline newline
+\end_inset
+
+ Kharagpur,
+ West Bengal - 721302,
+ India
+\begin_inset Newline newline
+\end_inset
+
+ ☎
+\begin_inset space \space{}
+\end_inset
+
++91 3222 283018
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+Letter
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \space{}
+\end_inset
+
+
+\begin_inset CommandInset href
+LatexCommand href
+name "kalyanpsi@aero.iitkgp.ac.in"
+target "kalyanps@aero.iitkgp.ac.in"
+type "mailto:"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset Box Frameless
+position "t"
+hor_pos "l"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "4in"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+
+\series bold
+Dr.
+ T.
+ K.
+ Jindal
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+ 
+\shape italic
+Professor
+\shape default
+
+\begin_inset Newline newline
+\end_inset
+
+ 
+\shape italic
+Aerospace Engineering Department
+\shape default
+ 
+\begin_inset Newline newline
+\end_inset
+
+ Punjab Engineering College (DU) Chandigarh
+\begin_inset Newline newline
+\end_inset
+
+ Sector 12,
+ Chandigarh - 160012,
+ India
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+Letter
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \space{}
+\end_inset
+
+
+\begin_inset CommandInset href
+LatexCommand href
+target "tkjindal@yahoo.com"
+type "mailto:"
+literal "false"
+
+\end_inset
+
+ and 
+\begin_inset CommandInset href
+LatexCommand href
+target "tkjindal@pec.edu.in"
+type "mailto:"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Note Note
+status open
+
+\begin_layout Plain Layout
+\begin_inset Box Frameless
+position "t"
+hor_pos "l"
+has_inner_box 1
+inner_pos "t"
+use_parbox 0
+use_makebox 0
+width "4in"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status collapsed
+
+\begin_layout Plain Layout
+
+\series bold
+Dr.
+ M.
+ S.
+ Prasad
+\series default
+
+\begin_inset Newline newline
+\end_inset
+
+ 
+\shape italic
+Professor & Director
+\shape default
+
+\begin_inset Newline newline
+\end_inset
+
+ 
+\shape italic
+Amity Institute of Space Science & Technology (AISST)
+\shape default
+ 
+\begin_inset Newline newline
+\end_inset
+
+ Amity University
+\begin_inset Newline newline
+\end_inset
+
+ Sector-125,
+ Noida,
+ UP - 201303,
+ India
+\begin_inset Newline newline
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+Letter
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \space{}
+\end_inset
+
+
+\begin_inset CommandInset href
+LatexCommand href
+target "msptechup@gmail.com"
+type "mailto:"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document

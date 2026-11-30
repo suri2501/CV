@@ -1,0 +1,806 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{1}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{Gupta_2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=995c5a94b5f62c0d9c070362b9ee24d9}{%
+           family={Gupta},
+           familyi={G\bibinitperiod},
+           given={Abha},
+           giveni={A\bibinitperiod}}}%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=e8cb5b407c3b84f958b9472278bcb192}{%
+           family={Ghosh},
+           familyi={G\bibinitperiod},
+           given={Anup},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier {BV}}%
+      }
+      \strng{namehash}{7b6c48b38a355e4c8501d6178dcfab56}
+      \strng{fullhash}{7b6c48b38a355e4c8501d6178dcfab56}
+      \strng{fullhashraw}{7b6c48b38a355e4c8501d6178dcfab56}
+      \strng{bibnamehash}{7b6c48b38a355e4c8501d6178dcfab56}
+      \strng{authorbibnamehash}{7b6c48b38a355e4c8501d6178dcfab56}
+      \strng{authornamehash}{7b6c48b38a355e4c8501d6178dcfab56}
+      \strng{authorfullhash}{7b6c48b38a355e4c8501d6178dcfab56}
+      \strng{authorfullhashraw}{7b6c48b38a355e4c8501d6178dcfab56}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Composite Structures}
+      \field{month}{3}
+      \field{title}{Static and dynamic {NURBS}-based isogeometric analysis of composite plates under hygrothermal environment}
+      \field{volume}{284}
+      \field{year}{2022}
+      \true{nocite}
+      \field{pages}{115083}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.compstruct.2021.115083
+      \endverb
+    \endentry
+    \entry{Jani_2023}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=a8451582dfc5dd70942dea72dd255939}{%
+           family={Jani},
+           familyi={J\bibinitperiod},
+           given={Nikul},
+           giveni={N\bibinitperiod}}}%
+        {{hash=b5cdb2605a3819262647b7e68897f8aa}{%
+           family={Chakraborty},
+           familyi={C\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {Springer Science}%
+        {Business Media {LLC}}%
+      }
+      \strng{namehash}{9cb83389f787931f6fc22111b8e66e2d}
+      \strng{fullhash}{9cb83389f787931f6fc22111b8e66e2d}
+      \strng{fullhashraw}{9cb83389f787931f6fc22111b8e66e2d}
+      \strng{bibnamehash}{9cb83389f787931f6fc22111b8e66e2d}
+      \strng{authorbibnamehash}{9cb83389f787931f6fc22111b8e66e2d}
+      \strng{authornamehash}{9cb83389f787931f6fc22111b8e66e2d}
+      \strng{authorfullhash}{9cb83389f787931f6fc22111b8e66e2d}
+      \strng{authorfullhashraw}{9cb83389f787931f6fc22111b8e66e2d}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Meccanica}
+      \field{month}{4}
+      \field{number}{5}
+      \field{title}{Parametrically excited microcantilever beam under large deflection and mass sensing}
+      \field{volume}{58}
+      \field{year}{2023}
+      \true{nocite}
+      \field{pages}{933\bibrangedash 957}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1007/s11012-023-01656-3
+      \endverb
+    \endentry
+    \entry{Sahoo_2024}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=5b8215f3c999c247cc5a5e5a34de5b3f}{%
+           family={Sahoo},
+           familyi={S\bibinitperiod},
+           given={Smruti\bibnamedelima Ranjan},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=fe98b4eef62fb8a3dc7ad309e34d18f8}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={B.\bibnamedelimi N.},
+           giveni={B\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {Springer Science}%
+        {Business Media LLC}%
+      }
+      \strng{namehash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{fullhash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{fullhashraw}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{bibnamehash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{authorbibnamehash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{authornamehash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{authorfullhash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{authorfullhashraw}{b860cf9ac5f9613fef41efba22496b44}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0975-5616}
+      \field{journaltitle}{International Journal of Advances in Engineering Sciences and Applied Mathematics}
+      \field{month}{5}
+      \field{title}{Bending analysis of functionally graded plates under mechanical and thermal environment using non-polynomial shear deformation theory}
+      \field{year}{2024}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.1007/s12572-024-00370-x
+      \endverb
+    \endentry
+    \entry{SAHOO_2026}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=c20519605468d8f5b532c7cc55d3c26d}{%
+           family={SAHOO},
+           familyi={S\bibinitperiod},
+           given={SMRUTI\bibnamedelima RANJAN},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=6af51f0d546fcd9708d520e23c88e6a7}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={Bhrigu\bibnamedelima Nath},
+           giveni={B\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier BV}%
+      }
+      \strng{namehash}{c08f80afb797be9d06e1a8114ad67011}
+      \strng{fullhash}{c08f80afb797be9d06e1a8114ad67011}
+      \strng{fullhashraw}{c08f80afb797be9d06e1a8114ad67011}
+      \strng{bibnamehash}{c08f80afb797be9d06e1a8114ad67011}
+      \strng{authorbibnamehash}{c08f80afb797be9d06e1a8114ad67011}
+      \strng{authornamehash}{c08f80afb797be9d06e1a8114ad67011}
+      \strng{authorfullhash}{c08f80afb797be9d06e1a8114ad67011}
+      \strng{authorfullhashraw}{c08f80afb797be9d06e1a8114ad67011}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Finite Element Analysis of Free Vibration and Bending Behavior of Porous Functionally Graded Plates Based on a Non-Polynomial Higher-Order Shear Deformation Theory}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.2139/ssrn.6602738
+      \endverb
+      \verb{urlraw}
+      \verb http://dx.doi.org/10.2139/ssrn.6602738
+      \endverb
+      \verb{url}
+      \verb http://dx.doi.org/10.2139/ssrn.6602738
+      \endverb
+    \endentry
+    \entry{Sharma_2024}{article}{}{}
+      \name{author}{7}{}{%
+        {{hash=ff56ec2d4513c11b98a6dfa0dbd09458}{%
+           family={Sharma},
+           familyi={S\bibinitperiod},
+           given={Harish\bibnamedelima K.},
+           giveni={H\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=5cad03d5f486107d80736d76d8a1ac83}{%
+           family={Srivastava},
+           familyi={S\bibinitperiod},
+           given={Manish\bibnamedelima C.},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=a392bbf23b794b96f162662a83949e85}{%
+           family={Rajak},
+           familyi={R\bibinitperiod},
+           given={Basudeb},
+           giveni={B\bibinitperiod}}}%
+        {{hash=3638c4dfb89677d4162b9029268a3f3a}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={Suraj},
+           giveni={S\bibinitperiod}}}%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=ccd1bb67dfcb358098c1948436fc49e6}{%
+           family={Kumar},
+           familyi={K\bibinitperiod},
+           given={Rahul},
+           giveni={R\bibinitperiod}}}%
+        {{hash=b90f680da77b9995df4f2356f9198915}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={Jeeoot},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {Springer Science}%
+        {Business Media LLC}%
+      }
+      \strng{namehash}{cd847d68e7e081717b3b83f4adf7f00d}
+      \strng{fullhash}{77e9d677619f21956156d0bb48b435fd}
+      \strng{fullhashraw}{77e9d677619f21956156d0bb48b435fd}
+      \strng{bibnamehash}{cd847d68e7e081717b3b83f4adf7f00d}
+      \strng{authorbibnamehash}{cd847d68e7e081717b3b83f4adf7f00d}
+      \strng{authornamehash}{cd847d68e7e081717b3b83f4adf7f00d}
+      \strng{authorfullhash}{77e9d677619f21956156d0bb48b435fd}
+      \strng{authorfullhashraw}{77e9d677619f21956156d0bb48b435fd}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2093-6311}
+      \field{journaltitle}{International Journal of Steel Structures}
+      \field{month}{10}
+      \field{number}{1}
+      \field{title}{Effect of Porosity on Stability Analysis of Bidirectional FGM Skew Plate via Higher Order Shear Deformation Theory and RBF Approach}
+      \field{volume}{25}
+      \field{year}{2024}
+      \true{nocite}
+      \field{pages}{55\bibrangedash 67}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1007/s13296-024-00910-y
+      \endverb
+    \endentry
+    \entry{Thakur_2021b}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=e12b1bb65e4c34703e4ecbb03e5fec53}{%
+           family={Thakur},
+           familyi={T\bibinitperiod},
+           given={Babu\bibnamedelima Ranjan},
+           giveni={B\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=fe98b4eef62fb8a3dc7ad309e34d18f8}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={B.N.},
+           giveni={B\bibinitperiod}}}%
+        {{hash=4cfb9baa9933e5993fd01d735ec33e60}{%
+           family={Maiti},
+           familyi={M\bibinitperiod},
+           given={D.K.},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier {BV}}%
+      }
+      \strng{namehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{fullhash}{531e4ee61651a00d66be951e19d1537f}
+      \strng{fullhashraw}{531e4ee61651a00d66be951e19d1537f}
+      \strng{bibnamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authorbibnamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authornamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authorfullhash}{531e4ee61651a00d66be951e19d1537f}
+      \strng{authorfullhashraw}{531e4ee61651a00d66be951e19d1537f}
+      \field{extraname}{1}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Composite Structures}
+      \field{month}{10}
+      \field{title}{Dynamic analysis of flat and folded laminated composite plates under hygrothermal environment using a nonpolynomial shear deformation theory}
+      \field{volume}{274}
+      \field{year}{2021}
+      \true{nocite}
+      \field{pages}{114327}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.compstruct.2021.114327
+      \endverb
+    \endentry
+    \entry{Thakur_2020}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=e12b1bb65e4c34703e4ecbb03e5fec53}{%
+           family={Thakur},
+           familyi={T\bibinitperiod},
+           given={Babu\bibnamedelima Ranjan},
+           giveni={B\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=fe98b4eef62fb8a3dc7ad309e34d18f8}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={B.N.},
+           giveni={B\bibinitperiod}}}%
+        {{hash=4cfb9baa9933e5993fd01d735ec33e60}{%
+           family={Maiti},
+           familyi={M\bibinitperiod},
+           given={D.K.},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier {BV}}%
+      }
+      \strng{namehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{fullhash}{531e4ee61651a00d66be951e19d1537f}
+      \strng{fullhashraw}{531e4ee61651a00d66be951e19d1537f}
+      \strng{bibnamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authorbibnamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authornamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authorfullhash}{531e4ee61651a00d66be951e19d1537f}
+      \strng{authorfullhashraw}{531e4ee61651a00d66be951e19d1537f}
+      \field{extraname}{2}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Aerospace Science and Technology}
+      \field{month}{11}
+      \field{title}{Dynamic analysis of folded laminated composite plate using nonpolynomial shear deformation theory}
+      \field{volume}{106}
+      \field{year}{2020}
+      \true{nocite}
+      \field{pages}{106083}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.ast.2020.106083
+      \endverb
+    \endentry
+    \entry{Thakur_2021a}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=e12b1bb65e4c34703e4ecbb03e5fec53}{%
+           family={Thakur},
+           familyi={T\bibinitperiod},
+           given={Babu\bibnamedelima Ranjan},
+           giveni={B\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=fe98b4eef62fb8a3dc7ad309e34d18f8}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={B.N.},
+           giveni={B\bibinitperiod}}}%
+        {{hash=4cfb9baa9933e5993fd01d735ec33e60}{%
+           family={Maiti},
+           familyi={M\bibinitperiod},
+           given={D.K.},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier {BV}}%
+      }
+      \strng{namehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{fullhash}{531e4ee61651a00d66be951e19d1537f}
+      \strng{fullhashraw}{531e4ee61651a00d66be951e19d1537f}
+      \strng{bibnamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authorbibnamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authornamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authorfullhash}{531e4ee61651a00d66be951e19d1537f}
+      \strng{authorfullhashraw}{531e4ee61651a00d66be951e19d1537f}
+      \field{extraname}{3}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Non-Linear Mechanics}
+      \field{month}{1}
+      \field{title}{Geometrically nonlinear dynamic analysis of laminated composite plate using a nonpolynomial shear deformation theory}
+      \field{volume}{128}
+      \field{year}{2021}
+      \true{nocite}
+      \field{pages}{103635}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.ijnonlinmec.2020.103635
+      \endverb
+    \endentry
+    \entry{verma2023unified}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=995c5a94b5f62c0d9c070362b9ee24d9}{%
+           family={Gupta},
+           familyi={G\bibinitperiod},
+           given={Abha},
+           giveni={A\bibinitperiod}}}%
+        {{hash=e12b1bb65e4c34703e4ecbb03e5fec53}{%
+           family={Thakur},
+           familyi={T\bibinitperiod},
+           given={Babu\bibnamedelima Ranjan},
+           giveni={B\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=611ac95f3c4037ed466cf6373a22a590}{%
+           family={Oguamanam},
+           familyi={O\bibinitperiod},
+           given={Donatus},
+           giveni={D\bibinitperiod}}}%
+        {{hash=fe98b4eef62fb8a3dc7ad309e34d18f8}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={BN},
+           giveni={B\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{4d1ce8529eafcdb994be544578093f62}
+      \strng{fullhash}{0eaecbf7e98c8afbf25397ede8ced34f}
+      \strng{fullhashraw}{0eaecbf7e98c8afbf25397ede8ced34f}
+      \strng{bibnamehash}{4d1ce8529eafcdb994be544578093f62}
+      \strng{authorbibnamehash}{4d1ce8529eafcdb994be544578093f62}
+      \strng{authornamehash}{4d1ce8529eafcdb994be544578093f62}
+      \strng{authorfullhash}{0eaecbf7e98c8afbf25397ede8ced34f}
+      \strng{authorfullhashraw}{0eaecbf7e98c8afbf25397ede8ced34f}
+      \field{extraname}{1}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Non-Linear Mechanics}
+      \field{title}{A unified buckling formulation for linear and nonlinear analysis of laminated plates using penalty based C0 FEM-HSDT model}
+      \field{year}{2023}
+      \true{nocite}
+      \field{pages}{104619}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.ijnonlinmec.2023.104619
+      \endverb
+    \endentry
+    \entry{Verma_2021}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=e12b1bb65e4c34703e4ecbb03e5fec53}{%
+           family={Thakur},
+           familyi={T\bibinitperiod},
+           given={Babu\bibnamedelima Ranjan},
+           giveni={B\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=fe98b4eef62fb8a3dc7ad309e34d18f8}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={B.N.},
+           giveni={B\bibinitperiod}}}%
+        {{hash=4cfb9baa9933e5993fd01d735ec33e60}{%
+           family={Maiti},
+           familyi={M\bibinitperiod},
+           given={D.K.},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier {BV}}%
+      }
+      \strng{namehash}{4d1ce8529eafcdb994be544578093f62}
+      \strng{fullhash}{ae8e20d9e1391a2c578cc083b328c995}
+      \strng{fullhashraw}{ae8e20d9e1391a2c578cc083b328c995}
+      \strng{bibnamehash}{4d1ce8529eafcdb994be544578093f62}
+      \strng{authorbibnamehash}{4d1ce8529eafcdb994be544578093f62}
+      \strng{authornamehash}{4d1ce8529eafcdb994be544578093f62}
+      \strng{authorfullhash}{ae8e20d9e1391a2c578cc083b328c995}
+      \strng{authorfullhashraw}{ae8e20d9e1391a2c578cc083b328c995}
+      \field{extraname}{2}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Aerospace Science and Technology}
+      \field{month}{5}
+      \field{title}{Geometrically nonlinear flexural analysis of multilayered composite plate using polynomial and non-polynomial shear deformation theories}
+      \field{volume}{112}
+      \field{year}{2021}
+      \true{nocite}
+      \field{pages}{106635}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.ast.2021.106635
+      \endverb
+    \endentry
+    \entry{Verma_2024}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=995c5a94b5f62c0d9c070362b9ee24d9}{%
+           family={Gupta},
+           familyi={G\bibinitperiod},
+           given={Abha},
+           giveni={A\bibinitperiod}}}%
+        {{hash=53ff18d526eae4c3bd66e494848c68f8}{%
+           family={Prasad},
+           familyi={P\bibinitperiod},
+           given={Rabindra},
+           giveni={R\bibinitperiod}}}%
+        {{hash=611ac95f3c4037ed466cf6373a22a590}{%
+           family={Oguamanam},
+           familyi={O\bibinitperiod},
+           given={Donatus},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier BV}%
+      }
+      \strng{namehash}{4d1ce8529eafcdb994be544578093f62}
+      \strng{fullhash}{217e08664ba7d24583bfcc3b713c454d}
+      \strng{fullhashraw}{217e08664ba7d24583bfcc3b713c454d}
+      \strng{bibnamehash}{4d1ce8529eafcdb994be544578093f62}
+      \strng{authorbibnamehash}{4d1ce8529eafcdb994be544578093f62}
+      \strng{authornamehash}{4d1ce8529eafcdb994be544578093f62}
+      \strng{authorfullhash}{217e08664ba7d24583bfcc3b713c454d}
+      \strng{authorfullhashraw}{217e08664ba7d24583bfcc3b713c454d}
+      \field{extraname}{3}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1270-9638}
+      \field{journaltitle}{Aerospace Science and Technology}
+      \field{month}{9}
+      \field{title}{NURBS-based isogeometric formulation for linear and nonlinear buckling analysis of laminated composite plates using constrained and unconstrained TSDTs}
+      \field{year}{2024}
+      \true{nocite}
+      \field{pages}{109561}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.ast.2024.109561
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+
+\refsection{2}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{Sahoo_2026}{inbook}{}{}
+      \name{author}{3}{}{%
+        {{hash=5b8215f3c999c247cc5a5e5a34de5b3f}{%
+           family={Sahoo},
+           familyi={S\bibinitperiod},
+           given={Smruti\bibnamedelima Ranjan},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=fe98b4eef62fb8a3dc7ad309e34d18f8}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={B.\bibnamedelimi N.},
+           giveni={B\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {CRC Press}%
+      }
+      \strng{namehash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{fullhash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{fullhashraw}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{bibnamehash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{authorbibnamehash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{authornamehash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{authorfullhash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{authorfullhashraw}{b860cf9ac5f9613fef41efba22496b44}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Mechanics of Advanced Materials and Structures}
+      \field{isbn}{9781003770442}
+      \field{month}{2}
+      \field{title}{Linear thermal bending analysis of functionally graded square plate under different boundary conditions and geometric effects}
+      \field{year}{2026}
+      \true{nocite}
+      \field{pages}{146\bibrangedash 152}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1201/9781003770442-18
+      \endverb
+      \verb{urlraw}
+      \verb http://dx.doi.org/10.1201/9781003770442-18
+      \endverb
+      \verb{url}
+      \verb http://dx.doi.org/10.1201/9781003770442-18
+      \endverb
+    \endentry
+    \entry{Thakur_2022}{incollection}{}{}
+      \name{author}{4}{}{%
+        {{hash=e12b1bb65e4c34703e4ecbb03e5fec53}{%
+           family={Thakur},
+           familyi={T\bibinitperiod},
+           given={Babu\bibnamedelima Ranjan},
+           giveni={B\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=4cfb9baa9933e5993fd01d735ec33e60}{%
+           family={Maiti},
+           familyi={M\bibinitperiod},
+           given={D.\bibnamedelimi K.},
+           giveni={D\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=fe98b4eef62fb8a3dc7ad309e34d18f8}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={B.\bibnamedelimi N.},
+           giveni={B\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Routledge}%
+      }
+      \strng{namehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{fullhash}{e27f0f3c768c318603820233568d92ce}
+      \strng{fullhashraw}{e27f0f3c768c318603820233568d92ce}
+      \strng{bibnamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authorbibnamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authornamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authorfullhash}{e27f0f3c768c318603820233568d92ce}
+      \strng{authorfullhashraw}{e27f0f3c768c318603820233568d92ce}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Aerospace and Associated Technology}
+      \field{month}{9}
+      \field{title}{Effect of hygrothermal environment on dynamic behaviour of folded laminated composite plate}
+      \field{year}{2022}
+      \true{nocite}
+      \field{pages}{112\bibrangedash 117}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1201/9781003324539-20
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1201%2F9781003324539-20
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1201%2F9781003324539-20
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+
+\refsection{3}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{Sahoo_2026}{inbook}{}{}
+      \name{author}{3}{}{%
+        {{hash=5b8215f3c999c247cc5a5e5a34de5b3f}{%
+           family={Sahoo},
+           familyi={S\bibinitperiod},
+           given={Smruti\bibnamedelima Ranjan},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=fe98b4eef62fb8a3dc7ad309e34d18f8}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={B.\bibnamedelimi N.},
+           giveni={B\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {CRC Press}%
+      }
+      \strng{namehash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{fullhash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{fullhashraw}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{bibnamehash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{authorbibnamehash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{authornamehash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{authorfullhash}{b860cf9ac5f9613fef41efba22496b44}
+      \strng{authorfullhashraw}{b860cf9ac5f9613fef41efba22496b44}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Mechanics of Advanced Materials and Structures}
+      \field{isbn}{9781003770442}
+      \field{month}{2}
+      \field{title}{Linear thermal bending analysis of functionally graded square plate under different boundary conditions and geometric effects}
+      \field{year}{2026}
+      \true{nocite}
+      \field{pages}{146\bibrangedash 152}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1201/9781003770442-18
+      \endverb
+      \verb{urlraw}
+      \verb http://dx.doi.org/10.1201/9781003770442-18
+      \endverb
+      \verb{url}
+      \verb http://dx.doi.org/10.1201/9781003770442-18
+      \endverb
+    \endentry
+    \entry{Thakur_2022}{incollection}{}{}
+      \name{author}{4}{}{%
+        {{hash=e12b1bb65e4c34703e4ecbb03e5fec53}{%
+           family={Thakur},
+           familyi={T\bibinitperiod},
+           given={Babu\bibnamedelima Ranjan},
+           giveni={B\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=3e4f74ff42a22f559bf2952a13e5dba5}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Surendra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=4cfb9baa9933e5993fd01d735ec33e60}{%
+           family={Maiti},
+           familyi={M\bibinitperiod},
+           given={D.\bibnamedelimi K.},
+           giveni={D\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=fe98b4eef62fb8a3dc7ad309e34d18f8}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={B.\bibnamedelimi N.},
+           giveni={B\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Routledge}%
+      }
+      \strng{namehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{fullhash}{e27f0f3c768c318603820233568d92ce}
+      \strng{fullhashraw}{e27f0f3c768c318603820233568d92ce}
+      \strng{bibnamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authorbibnamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authornamehash}{3f10b900f1211d5b17c1e4475d787c1f}
+      \strng{authorfullhash}{e27f0f3c768c318603820233568d92ce}
+      \strng{authorfullhashraw}{e27f0f3c768c318603820233568d92ce}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Aerospace and Associated Technology}
+      \field{month}{9}
+      \field{title}{Effect of hygrothermal environment on dynamic behaviour of folded laminated composite plate}
+      \field{year}{2022}
+      \true{nocite}
+      \field{pages}{112\bibrangedash 117}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1201/9781003324539-20
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1201%2F9781003324539-20
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1201%2F9781003324539-20
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

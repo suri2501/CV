@@ -1,48 +1,45 @@
-This is BibTeX, Version 0.99d
-Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
-The top-level auxiliary file: CV.aux
-I found no \citation commands---while reading file CV.aux
-I found no \bibdata command---while reading file CV.aux
-I found no \bibstyle command---while reading file CV.aux
-You've used 0 entries,
-            0 wiz_defined-function locations,
-            83 strings with 478 characters,
-and the built_in function-call counts, 0 in all, are:
-= -- 0
-> -- 0
-< -- 0
-+ -- 0
-- -- 0
-* -- 0
-:= -- 0
-add.period$ -- 0
-call.type$ -- 0
-change.case$ -- 0
-chr.to.int$ -- 0
-cite$ -- 0
-duplicate$ -- 0
-empty$ -- 0
-format.name$ -- 0
-if$ -- 0
-int.to.chr$ -- 0
-int.to.str$ -- 0
-missing$ -- 0
-newline$ -- 0
-num.names$ -- 0
-pop$ -- 0
-preamble$ -- 0
-purify$ -- 0
-quote$ -- 0
-skip$ -- 0
-stack$ -- 0
-substring$ -- 0
-swap$ -- 0
-text.length$ -- 0
-text.prefix$ -- 0
-top$ -- 0
-type$ -- 0
-warning$ -- 0
-while$ -- 0
-width$ -- 0
-write$ -- 0
-(There were 3 error messages)
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'CV.blg'
+[89] biber-MSWIN64:342> INFO - === 
+[124] Biber.pm:421> INFO - Reading 'CV.bcf'
+[212] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[213] Biber.pm:999> INFO - Using all citekeys in bib section 1
+[213] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[213] Biber.pm:999> INFO - Using all citekeys in bib section 2
+[213] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[213] Biber.pm:999> INFO - Using all citekeys in bib section 3
+[213] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[232] Biber.pm:4487> INFO - Processing section 1
+[241] Biber.pm:4678> INFO - Looking for bibtex file 'journal.bib' for section 1
+[289] bibtex.pm:1713> INFO - LaTeX decoding ...
+[303] bibtex.pm:1519> INFO - Found BibTeX data source 'journal.bib'
+[383] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[383] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[383] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'en-US'
+[383] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[396] Biber.pm:4487> INFO - Processing section 2
+[397] Biber.pm:4678> INFO - Looking for bibtex file 'chapter.bib' for section 2
+[461] bibtex.pm:1713> INFO - LaTeX decoding ...
+[465] bibtex.pm:1519> INFO - Found BibTeX data source 'chapter.bib'
+[493] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[493] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[493] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'en-US'
+[493] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[495] Biber.pm:4487> INFO - Processing section 3
+[496] Biber.pm:4678> INFO - Looking for bibtex file 'chapter.bib' for section 3
+[535] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[535] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[535] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'en-US'
+[535] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[537] bbl.pm:676> INFO - Writing 'CV.bbl' with encoding 'UTF-8'
+[545] bbl.pm:779> INFO - Output to CV.bbl
+[546] Biber.pm:132> WARN - Duplicate entry key: 'Sharma_2024' in file 'journal.bib', skipping ...
+[546] Biber.pm:132> WARN - legacy month field 'may' in entry 'Verma_2021' is not an integer - this will probably not sort properly.
+[546] Biber.pm:132> WARN - legacy month field 'apr' in entry 'Jani_2023' is not an integer - this will probably not sort properly.
+[546] Biber.pm:132> WARN - legacy month field 'oct' in entry 'Thakur_2021b' is not an integer - this will probably not sort properly.
+[546] Biber.pm:132> WARN - legacy month field 'mar' in entry 'Gupta_2022' is not an integer - this will probably not sort properly.
+[546] Biber.pm:132> WARN - legacy month field 'jan' in entry 'Thakur_2021a' is not an integer - this will probably not sort properly.
+[546] Biber.pm:132> WARN - legacy month field 'nov' in entry 'Thakur_2020' is not an integer - this will probably not sort properly.
+[546] Biber.pm:132> WARN - legacy month field 'sep' in entry 'Thakur_2022' is not an integer - this will probably not sort properly.
+[546] Biber.pm:132> WARN - legacy month field 'sep' in entry 'Thakur_2022' is not an integer - this will probably not sort properly.
+[546] Biber.pm:134> INFO - WARNINGS: 9
